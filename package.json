@@ -1,0 +1,10 @@
+{
+  "name": "ai-career-copilot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "AI Career Copilot — Engineering Edition. Zero-build Vercel web app with Gemini 2.5 Flash resume analysis.",
+  "engines": {
+    "node": ">=18"
+  }
+}
